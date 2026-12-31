@@ -1,0 +1,19 @@
+{
+  "name": "mindsaathi-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "express-rate-limit": "^7.2.0",
+    "openai": "^4.28.4"
+  },
+  "private": true,
+  "overrides": {
+    "qs": "^6.16.3"
+  }
+}
