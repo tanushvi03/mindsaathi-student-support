@@ -2,6 +2,8 @@
 
 A private wellness companion for students in India. Type how you feel, check in on your mood, write a journal, breathe, and find real help fast.
 
+**[Try it live](https://mindsaathi-b7pw.onrender.com)** (free hosting: the first visit can take about a minute to wake up)
+
 > MindSaathi is a self-help tool. It does not diagnose and is not a crisis service. In India, call **Tele-MANAS 14416** (free, 24/7) or **112** in an emergency.
 
 ## What it does
